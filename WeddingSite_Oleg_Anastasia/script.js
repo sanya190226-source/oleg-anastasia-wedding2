@@ -1,0 +1,1 @@
+const t=document.getElementById('timer');const d=new Date('2026-09-09T13:00:00');setInterval(()=>{let s=Math.max(0,(d-new Date())/1000|0);let days=s/86400|0;s%=86400;let h=s/3600|0;s%=3600;let m=s/60|0;let sec=s%60;t.textContent=`До свадьбы: ${days}д ${h}ч ${m}м ${sec}с`;},1000);

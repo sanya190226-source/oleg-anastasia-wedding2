@@ -1,0 +1,1 @@
+Откройте index.html или загрузите папку на GitHub Pages/Vercel.
